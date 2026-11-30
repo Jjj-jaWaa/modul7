@@ -1,0 +1,137 @@
+/* ==============================================
+   File  : style.css
+   Fungsi: Mengatur tampilan seluruh halaman
+   ============================================== */
+
+/* ========== RESET & BASE ========== */
+* {
+    margin: 0;                  /* Menghapus margin bawaan browser */
+    padding: 0;                 /* Menghapus padding bawaan browser */
+    box-sizing: border-box;     /* Memastikan padding dan border tidak menambah lebar elemen */
+}
+
+body {
+    font-family: Arial, sans-serif; /* Jenis huruf utama halaman */
+    background-color: #f4f4f4;      /* Warna latar belakang abu-abu terang */
+    padding: 20px;                  /* Jarak tepi dalam halaman */
+}
+
+/* ========== CONTAINER ========== */
+.container {
+    max-width: 900px;           /* Membatasi lebar maksimal konten agar rapi di layar besar */
+    margin: 0 auto;             /* Memposisikan container tepat di tengah secara horizontal */
+}
+
+/* ========== HEADER ========== */
+h1 {
+    text-align: center;         /* Teks judul rata tengah */
+    margin-bottom: 20px;        /* Jarak bawah judul ke elemen berikutnya */
+    color: #333;                /* Warna teks abu-abu gelap */
+}
+
+/* ========== ALERT / PESAN ========== */
+.alert {
+    padding: 12px 16px;         /* Ruang dalam kotak notifikasi */
+    margin-bottom: 15px;        /* Jarak bawah kotak notifikasi */
+    border-radius: 4px;         /* Sudut kotak sedikit melengkung */
+    font-weight: bold;          /* Teks notifikasi ditebalkan */
+}
+
+.alert-success {
+    background-color: #d4edda;  /* Latar hijau lembut untuk pesan sukses */
+    color: #155724;             /* Warna teks hijau tua */
+    border: 1px solid #c3e6cb;  /* Garis tepi hijau */
+}
+
+.alert-error {
+    background-color: #f8d7da;  /* Latar merah lembut untuk pesan gagal */
+    color: #721c24;             /* Warna teks merah tua */
+    border: 1px solid #f5c6cb;  /* Garis tepi merah */
+}
+
+/* ========== CARD ========== */
+.card {
+    background-color: #fff;     /* Latar belakang kartu berwarna putih */
+    border: 1px solid #ddd;     /* Garis tepi tipis abu-abu */
+    border-radius: 6px;         /* Sudut kartu melengkung */
+    margin-bottom: 20px;        /* Jarak antar kartu */
+    overflow: hidden;           /* Memastikan isi di dalam kartu mengikuti lengkungan sudut */
+}
+
+.card-header {
+    background-color: #007bff;  /* Latar biru pada bagian kepala kartu */
+    color: #fff;                /* Teks putih pada kepala kartu */
+    padding: 12px 16px;         /* Ruang dalam kepala kartu */
+    font-size: 18px;            /* Ukuran huruf judul kartu */
+    font-weight: bold;          /* Menebalkan judul kartu */
+}
+
+.card-body {
+    padding: 20px;              /* Ruang dalam isi kartu */
+}
+
+/* ========== FORM ========== */
+.form-group {
+    margin-bottom: 12px;        /* Jarak vertikal antar kolom input */
+}
+
+.form-group label {
+    display: block;             /* Membuat label berada di baris terpisah di atas input */
+    margin-bottom: 4px;         /* Jarak antara label dan kotak input */
+    font-weight: bold;          /* Menebalkan teks label */
+    color: #555;                /* Warna teks label abu-abu sedang */
+}
+
+.form-group input {
+    width: 100%;                /* Lebar kotak input memenuhi wadahnya */
+    padding: 8px 10px;          /* Ruang dalam kotak teks */
+    border: 1px solid #ccc;     /* Garis tepi abu-abu pada input */
+    border-radius: 4px;         /* Sudut input melengkung */
+    font-size: 14px;            /* Ukuran huruf ketikan input */
+}
+
+/* ========== BUTTON ========== */
+.btn {
+    display: inline-block;      /* Agar elemen <a> bisa diberi padding seperti tombol */
+    padding: 8px 16px;          /* Ukuran ruang dalam tombol */
+    border: none;               /* Menghilangkan garis tepi default tombol */
+    border-radius: 4px;         /* Sudut tombol melengkung */
+    font-size: 14px;            /* Ukuran huruf tombol */
+    cursor: pointer;            /* Mengubah kursor menjadi ikon tangan saat diarahkan */
+    text-decoration: none;      /* Menghilangkan garis bawah pada tombol berbasis link <a> */
+    color: #fff;                /* Warna teks tombol putih */
+}
+
+/* Variasi warna tombol berdasarkan fungsinya */
+.btn-primary   { background-color: #007bff; }               /* Biru (aksi utama/simpan) */
+.btn-success   { background-color: #28a745; }               /* Hijau (tambah data) */
+.btn-warning   { background-color: #ffc107; color: #333; }  /* Kuning (edit data) */
+.btn-danger    { background-color: #dc3545; }               /* Merah (hapus/batal) */
+.btn:hover     { opacity: 0.85; }                           /* Efek sedikit transparan saat kursor di atas tombol */
+
+/* ========== TABLE ========== */
+table {
+    width: 100%;                /* Tabel melebar penuh mengikuti card-body */
+    border-collapse: collapse;  /* Menggabungkan garis batas sel agar tidak ganda */
+}
+
+table th,
+table td {
+    padding: 10px 12px;             /* Ruang dalam setiap sel tabel */
+    text-align: left;               /* Teks sel rata kiri */
+    border-bottom: 1px solid #ddd;  /* Garis pemisah horizontal antar baris */
+}
+
+table th {
+    background-color: #f8f9fa;  /* Warna latar abu-abu sangat muda pada header tabel */
+    font-weight: bold;          /* Menebalkan judul kolom tabel */
+}
+
+table tr:hover {
+    background-color: #f1f1f1;  /* Sorotan warna baris saat kursor diarahkan */
+}
+
+/* ========== AKSI ========== */
+.aksi a {
+    margin-right: 5px;          /* Memberi jarak horizontal antara tombol Edit dan Hapus */
+}
